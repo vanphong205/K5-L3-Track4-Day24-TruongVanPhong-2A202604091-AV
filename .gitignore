@@ -11,3 +11,4 @@ data/
 *.npz
 *.npy
 plans/reports/*.log
+my-docs/
